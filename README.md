@@ -1,42 +1,24 @@
-# Cineflix — Movie Search Application
+# Movie Search Application
 
-A Netflix-inspired React + Vite movie and series search web application powered by the **OMDb API**, featuring debounced search, pagination, full movie details with ratings breakdown, and `localStorage`-backed favorites (**My List**).
+A React movie search web application built with **Vite** for searching movies, browsing poster metadata and titles, viewing movie details, and managing saved/favorite picks.
 
-**Live Demo:** https://moviesearchapplication.vercel.app/  
-**Repository:** https://github.com/nilimeshbasu/Movie-Search-Application-
+## Live Demo & Repository
 
----
+- **Live Deployment:** [https://movie-search-application-azure.vercel.app/](https://movie-search-application-azure.vercel.app/)
+- **GitHub Repository:** [https://github.com/Rudranil2114/Movie-Search-Application-](https://github.com/Rudranil2114/Movie-Search-Application-)
 
-## Features
+## Key Features
 
-- **Debounced Movie Search & Filtering:** Search titles with request debouncing and filter by format (`movie`, `series`, `episode`) or release year.
-- **Pagination:** Navigate cleanly across multi-page OMDb search results.
-- **Movie Details & Ratings:** View full plot, runtime, genre, director, cast, IMDb rating, and source rating breakdowns.
-- **Favorites (`My List`):** Add or remove favorite titles and persist selections in `localStorage`.
-- **Netflix-Inspired Dark UI:** Sticky navigation bar, featured match hero banner, hoverable poster grid, and detail modal.
+- **Instant Movie Search**: Search titles by keyword and browse matching results in a responsive grid.
+- **Movie Details & Poster Metadata**: Inspect release years, types, posters, and detailed title information.
+- **Watchlist / Favorites Support**: Bookmark or keep track of preferred titles across sessions.
+- **Responsive UI**: Styled with modern CSS cards, controls, and mobile-friendly layouts.
 
----
+## Project Structure
 
-## Tech Stack
-
-- **Frontend:** React, JavaScript (ES6+), CSS3
-- **Build Tool:** Vite
-- **API:** OMDb REST API (`https://www.omdbapi.com/`)
-- **Storage:** Browser `localStorage`
-- **Deployment:** Vercel
-
----
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js (v18 or higher recommended)
-- npm
-
-### Installation & Local Development
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/nilimeshbasu/Movie-Search-Application-.git](https://github.com/nilimeshbasu/Movie-Search-Application-.git)
-   cd Movie-Search-Application-
+```text
+src/
+├── App.css
+├── App.jsx
+├── index.css
+└── main.jsx
